@@ -6,3 +6,10 @@
 ### Es un conjunto de datos o combinación de conjuntos datos, cuyo tamaño, complejidad y velocidad de crecimiento.
 ### Aunque el tamaño utilizado para determinar si un conjunto de datos determinado se considera Big Data no está firmemente definido y sigue cambiando con el tiempo, se estima que el tamaño es de 30 a 50 terabyts o Petabyts.
 ### La naturaleza compleja del Big Data se debe principalmente a la naturaleza no estructurada de gran parte de los datos generados por las tecnologías modernas, como los web logs, la identificación por radiofrecuencia, los sensores incorporados en dispositivos, la maquinaria, los vehículos, las búsquedas en Internet, las redes sociales como Facebook, computadoras portátiles, teléfonos inteligentes y otros teléfonos móviles, dispositivos GPS y registros de centros de llamadas.
+
+## Importancia del Big data
+### Lo que hace que Big Data sea tan útil para muchas empresas es el hecho de que proporciona respuestas a muchas preguntas que las empresas necesitan, proporcionando punto de referencia para la mismas. 
+### Con una cantidad grande de información, los datos pueden ser moldeados o probados de cualquier manera que la empresa considere adecuada. Al hacerlo, las organizaciones son capaces de identificar los problemas de una forma más comprensible.
+### La recopilación de grandes cantidades de datos y la búsqueda de tendencias dentro de los datos permiten que las empresas se muevan mucho más rápidamente, sin problemas y de manera eficiente. 
+### También les permite eliminar las áreas problemáticas antes de que los problemas acaben con sus beneficios o su reputación.
+## El análisis de Big Data ayuda a las organizaciones a aprovechar sus datos y utilizarlos para identificar nuevas oportunidades y beneficios como:

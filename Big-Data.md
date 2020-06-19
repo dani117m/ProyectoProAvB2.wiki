@@ -13,3 +13,10 @@
 ### La recopilación de grandes cantidades de datos y la búsqueda de tendencias dentro de los datos permiten que las empresas se muevan mucho más rápidamente, sin problemas y de manera eficiente. 
 ### También les permite eliminar las áreas problemáticas antes de que los problemas acaben con sus beneficios o su reputación.
 ## El análisis de Big Data ayuda a las organizaciones a aprovechar sus datos y utilizarlos para identificar nuevas oportunidades y beneficios como:
+
+## Reducción de coste 
+### Las grandes tecnologías de datos, como hadoop o spark y el análisis basado en la nube, aportan importantes ventajas en términos de costes cuando se trata de almacenar grandes cantidades de datos.
+## Mas rápido, mejor toma de decisiones 
+### Con la velocidad de Hadoop o spark y la analítica en memoria, combinada con la capacidad de analizar nuevas fuentes de datos, las empresas pueden analizar la información inmediatamente y tomar decisiones basadas en lo que han aprendido.
+## Nuevos productos y servicios
+### Con la capacidad de medir las necesidades de los clientes y la satisfacción a través de análisis viene el poder de dar a los clientes lo que quieren.

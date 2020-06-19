@@ -6,7 +6,7 @@
 ### Ricardo Israel Freire Carrion ([ricardoifc](https://github.com/ricardoifc))
 ###  Daniel Marcelo Medina  ([dani117m](https://github.com/dani117m))
 
-### Docente
+## Docente:
 ### Ing. Jorge López Vargas
 
 ### Periodo Abril 2020 - Julio 2020

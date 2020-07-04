@@ -21,3 +21,7 @@
 ### Con la velocidad de Hadoop o spark y la analítica en memoria, combinada con la capacidad de analizar nuevas fuentes de datos, las empresas pueden analizar la información inmediatamente y tomar decisiones basadas en lo que han aprendido.
 ## Nuevos productos y servicios
 ### Con la capacidad de medir las necesidades de los clientes y la satisfacción a través de análisis viene el poder de dar a los clientes lo que quieren.
+
+## Bibliográfica
+###- Big Data: ¿En qué consiste? Su importancia, desafíos y gobernabilidad.(s.f.). En Powerdata. Recuperado de https://www.powerdata.es/big-data#:~:text=Cuando%20hablamos%20de%20Big%20Data,convencionales%2C%20tales%20como%20bases%20de
+###- ¿Para qué sirve el Big data?.(s.f.). En Campusbigdata. Recuperado de https://www.campusbigdata.com/big-data-blog/item/77-bigdata-macrodatos-5v-datascience 

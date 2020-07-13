@@ -4,6 +4,7 @@
 En esta pagina se registraran todos los avances del proyecto pensado para este segundo bimestre, puede acceder a la información en la parte derecha de la pagina.
 ## Integrantes: 
 Ricardo Israel Freire Carrion ([ricardoifc](https://github.com/ricardoifc))
+
 Daniel Marcelo Medina  ([dani117m](https://github.com/dani117m))
 
 ## Docente:

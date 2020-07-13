@@ -2,7 +2,7 @@
 ## Apache Spark
 ### ¿Que es apache Spark?
 Apache Spark es un sistema de computación que se basa en Hadoop Map Reduce y que, principalmente, permite dividir o paralelizar el trabajo, ya que normalmente se instala en un clúster de máquina. La idea es que tengamos n máquinas, por ejemplo diez máquinas, y cada una de esas instancias va a tener instalada una versión de Apache Spark.
-De esta manera, cuando tengamos que procesar una gran cantidad de datos, por ejemplo un fichero muy grande, podemos dividir el mismo en diez partes, y cada máquina se encargará de una décima parte del fichero, y al final lo uniremos. Con esto estamos ganando velocidad, y la velocidad es clave en el mundo del Big Data.
+En la situacion que tengamos una gran cantidad de datos, podemos dividir el mismo en diez partes y cada parte se encargara una decima parte del fichero, y finalmente unirlos. Con esto hacemos el trabajo en menos tiempo ya que la velocidad es importante en el mundo de la Big Data.
 ### Características
 Está integrado con Apache Hadoop.
 Trabaja en memoria, con lo que se consigue mucha mayor velocidad de procesamiento.
@@ -18,3 +18,9 @@ Por último, hemos dicho que Spark es flexible en su utilización, y es que ofre
 Permite trabajar con datos más o menos estructurados (RDDs, dataframes, datasets) dependiendo de las necesidades y preferencias del usuario.
 
 Además, como hemos ido viendo a lo largo del post, se integra de manera muy cómoda con otras herramientas Big Data, en especial aquellas procedentes del proyecto Apache.
+
+Qué es Apache Spark (2010, October 13).
+ Recuperado de https://openwebinars.net/blog/que-es-apache-spark/
+https://openwebinars.net/blog/que-es-apache-spark/
+https://www.esic.edu/rethink/tecnologia/apache-spark-introduccion-que-es-y-como-funciona
+

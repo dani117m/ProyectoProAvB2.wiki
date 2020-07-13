@@ -21,8 +21,7 @@ Reducción de coste
 Las grandes tecnologías de datos, como hadoop o spark y el análisis basado en la nube, aportan importantes ventajas en términos de costes cuando se trata de almacenar grandes cantidades de datos.
 Mas rápido, mejor toma de decisiones 
 Con la velocidad de Hadoop o spark y la analítica en memoria, combinada con la capacidad de analizar nuevas fuentes de datos, las empresas pueden analizar la información inmediatamente y tomar decisiones basadas en lo que han aprendido.
-Nuevos productos y servicios
-### Con la capacidad de medir las necesidades de los clientes y la satisfacción a través de análisis viene el poder de dar a los clientes lo que quieren.
+Nuevos productos y servicios con la capacidad de medir las necesidades de los clientes y la satisfacción a través de análisis, dando el poder de dar a los clientes lo que quieren.
 
 ## Bibliográfica
 ### - Big Data: ¿En qué consiste? Su importancia, desafíos y gobernabilidad.(s.f.). En Powerdata. Recuperado de https://www.powerdata.es/big-data#:~:text=Cuando%20hablamos%20de%20Big%20Data,convencionales%2C%20tales%20como%20bases%20de****

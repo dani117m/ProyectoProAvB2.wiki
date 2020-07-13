@@ -19,8 +19,8 @@ Permite trabajar con datos más o menos estructurados (RDDs, dataframes, dataset
 
 Además, como hemos ido viendo a lo largo del post, se integra de manera muy cómoda con otras herramientas Big Data, en especial aquellas procedentes del proyecto Apache.
 
-Qué es Apache Spark (2010, October 13).
- Recuperado de https://openwebinars.net/blog/que-es-apache-spark/
-https://openwebinars.net/blog/que-es-apache-spark/
-https://www.esic.edu/rethink/tecnologia/apache-spark-introduccion-que-es-y-como-funciona
+Qué es Apache Spark (2018, Julio 02).
+Recuperado de https://openwebinars.net/blog/que-es-apache-spark/
+Apache Spark: Introducción, qué es y cómo funciona (2018, Enero).
+Recuperado de https://www.esic.edu/rethink/tecnologia/apache-spark-introduccion-que-es-y-como-funciona
 

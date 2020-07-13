@@ -1,6 +1,6 @@
 # BIG DATA
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/bigdata.jpg)
-### *** Big Data es un termino que describe el gran volumen de datos, tanto Estructurados como no estructurados, se utiliza para analizar datos y obtener información para tomar decisiones y movimientos de negocios acertados.**
+### Big Data es un termino que describe el gran volumen de datos, tanto Estructurados como no estructurados, se utiliza para analizar datos y obtener información para tomar decisiones y movimientos de negocios acertados.
 
 ## ¿Qué es big data?
 ### Es un conjunto de datos o combinación de conjuntos datos, cuyo tamaño, complejidad y velocidad de crecimiento.
@@ -9,17 +9,17 @@
 
 ## Importancia del Big data
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/importancia.jpg)
-### Lo que hace que Big Data sea tan útil para muchas empresas es el hecho de que proporciona respuestas a muchas preguntas que las empresas necesitan, proporcionando punto de referencia para la mismas. 
-### Con una cantidad grande de información, los datos pueden ser moldeados o probados de cualquier manera que la empresa considere adecuada. Al hacerlo, las organizaciones son capaces de identificar los problemas de una forma más comprensible.
-### La recopilación de grandes cantidades de datos y la búsqueda de tendencias dentro de los datos permiten que las empresas se muevan mucho más rápidamente, sin problemas y de manera eficiente. 
-### También les permite eliminar las áreas problemáticas antes de que los problemas acaben con sus beneficios o su reputación.
-## El análisis de Big Data ayuda a las organizaciones a aprovechar sus datos y utilizarlos para identificar nuevas oportunidades y beneficios como:
+Lo que hace que Big Data sea tan útil para muchas empresas es el hecho de que proporciona respuestas a muchas preguntas que las empresas necesitan, proporcionando punto de referencia para la mismas. 
+Con una cantidad grande de información, los datos pueden ser moldeados o probados de cualquier manera que la empresa considere adecuada. Al hacerlo, las organizaciones son capaces de identificar los problemas de una forma más comprensible.
+La recopilación de grandes cantidades de datos y la búsqueda de tendencias dentro de los datos permiten que las empresas se muevan mucho más rápidamente, sin problemas y de manera eficiente. 
+También les permite eliminar las áreas problemáticas antes de que los problemas acaben con sus beneficios o su reputación.
+El análisis de Big Data ayuda a las organizaciones a aprovechar sus datos y utilizarlos para identificar nuevas oportunidades y beneficios como:
 
-## Reducción de coste 
-### Las grandes tecnologías de datos, como hadoop o spark y el análisis basado en la nube, aportan importantes ventajas en términos de costes cuando se trata de almacenar grandes cantidades de datos.
-## Mas rápido, mejor toma de decisiones 
-### Con la velocidad de Hadoop o spark y la analítica en memoria, combinada con la capacidad de analizar nuevas fuentes de datos, las empresas pueden analizar la información inmediatamente y tomar decisiones basadas en lo que han aprendido.
-## Nuevos productos y servicios
+Reducción de coste 
+Las grandes tecnologías de datos, como hadoop o spark y el análisis basado en la nube, aportan importantes ventajas en términos de costes cuando se trata de almacenar grandes cantidades de datos.
+Mas rápido, mejor toma de decisiones 
+Con la velocidad de Hadoop o spark y la analítica en memoria, combinada con la capacidad de analizar nuevas fuentes de datos, las empresas pueden analizar la información inmediatamente y tomar decisiones basadas en lo que han aprendido.
+Nuevos productos y servicios
 ### Con la capacidad de medir las necesidades de los clientes y la satisfacción a través de análisis viene el poder de dar a los clientes lo que quieren.
 
 ## Bibliográfica

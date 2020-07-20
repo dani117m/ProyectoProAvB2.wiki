@@ -35,17 +35,17 @@ Con este metodo(z.show) vemos de forma mas visual el ingresos promedio por etnia
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/7.png)
 
 ## Pregunta 8
-
+Cantidad de personas por etnia por cada año
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/8.png)
 
 ## Pregunta 9
-
+Visualizacion de edad promedio por grupo de ocupaciones de los ciudadanos.
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/9.png)
 
 ## Pregunta 10
-
+Ingresos por meses de cada etnia
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/10.png)
 

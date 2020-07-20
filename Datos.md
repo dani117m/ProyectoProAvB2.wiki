@@ -1,2 +1,2 @@
 # Análisis de Datos
-Después de una análisis mas extenso de los datos, se han elegido los datos, afroecuatorianos, indígenas y mulatos,los mismos tiene una importacia alta gracias a que nos permite ver la brecha salariar que encontramos entre las diferente etnias de nuestro país 
+Después de una análisis mas extenso de los datos, se han elegido los datos, afroecuatorianos, indígenas y mulatos,los mismos tiene una importancia alta gracias a que nos permite ver la brecha salariar que encontramos entre las diferente etnias de nuestro país 

@@ -26,7 +26,10 @@ Cantidad mínima de ingreso por etnia
 
 Código utilizado:
 
+Encontrar la cantidad total de géneros por cada etnia en la base de datos
+
 In [1]:
+
 `val crosGeneroEtn = data.stat.crosstab("etnia", "genero").orderBy("etnia_genero")`
 
 `crosGeneroEtn.show`

@@ -9,43 +9,65 @@
 ## Pregunta 2
 ### ¿Porsentaje Indigenas, Afroecuatorianos , Negro y Mulato?
 
+***
+
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/2.png)
+
+***
 
 ## Pregunta 3
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/3.png)
 
+***
+
 ## Pregunta 4
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/4.png)
+
+***
 
 ## Pregunta 5
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/5.png)
 
+***
+
 ## Pregunta 6
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/6.png)
+
+***
 
 ## Pregunta 7
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/7.png)
 
+***
+
 ## Pregunta 8
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/8.png)
+
+***
 
 ## Pregunta 9
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/9.png)
 
+***
+
 ## Pregunta 10
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/10.png)
 
+***
+
 ## Pregunta 11
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/11.png)
+
+***
 
 ### Codigo utilizado:
 

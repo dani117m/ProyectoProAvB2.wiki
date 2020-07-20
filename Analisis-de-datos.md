@@ -3,16 +3,16 @@
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/1.png)
 
+Los mestizos son los que mas hay, como segundo los indígenas y le sigue los montubios
 ***
 
 
 ## Pregunta 2
 ### ¿Porsentaje Indigenas, Afroecuatorianos , Negro y Mulato?
 
-***
-
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/2.png)
 
+Los indigenas componen un 12.12% al total de personas que se han encuestado y le sigue los Afroecuatorianos, los Negros y finalente los Mulatos
 ***
 
 ## Pregunta 3

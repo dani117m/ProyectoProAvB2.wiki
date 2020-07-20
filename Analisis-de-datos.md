@@ -1,3 +1,6 @@
+Pregunta 1
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/1.png)
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/2.png)
 ### Codigo utilizado:
 
 In [0]:

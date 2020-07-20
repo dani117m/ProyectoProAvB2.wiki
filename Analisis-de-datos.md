@@ -3,7 +3,7 @@
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/1.png)
 
-Los mestizos son los que mas hay, como segundo los indígenas y le sigue los montubios
+Los mestizos son los que mas hay, como segundo los indígenas y le sigue los montubios.
 ***
 
 
@@ -12,37 +12,45 @@ Los mestizos son los que mas hay, como segundo los indígenas y le sigue los mon
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/2.png)
 
-Los indigenas componen un 12.12% al total de personas que se han encuestado y le sigue los Afroecuatorianos, los Negros y finalente los Mulatos
+Los indigenas componen un 12.12% al total de personas que se han encuestado y le sigue los Afroecuatorianos, los Negros y finalente los Mulatos.
 ***
 
 ## Pregunta 3
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/3.png)
 
+Los afroecuatorianos es la etnia que recibe mayor ingresos.
 ***
 
 ## Pregunta 4
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/4.png)
 
+La etnia de los Negros es el que que tiene el mayor porcentaje tiene que ganan menos del salario basico unificado.
 ***
 
 ## Pregunta 5
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/5.png)
 
+Los afroecuatorianos tienen mayor porcentaje de tener mas del salario basico unificado.
 ***
 
 ## Pregunta 6
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/6.png)
 
+Los Negros tienen un porcentaje mayor de tener el salario basico unificado
 ***
 
 ## Pregunta 7
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/7.png)
 
+Los indigenas tienen un minimo de 0$ y maximo de 44234$
+Los Afroecuatorianos tienen un minimo de 0$ y maximo de 13500$
+Los Negro tienen un minimo de 0$ y maximo de 20100$
+Los Mulato tienen un minimo de 0$ y maximo de 12900$
 ***
 
 ## Pregunta 8

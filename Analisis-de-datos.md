@@ -3,6 +3,9 @@
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/1.png)
 
+***
+
+
 ## Pregunta 2
 ### ¿Porsentaje Indigenas, Afroecuatorianos , Negro y Mulato?
 

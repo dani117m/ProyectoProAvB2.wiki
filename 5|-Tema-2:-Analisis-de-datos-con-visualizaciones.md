@@ -1,16 +1,16 @@
-## pregunta 1 
+## Pregunta 1 
 Encontrar la cantidad total de géneros por cada etnia en la base de datos.
 
-## pregunta 2 
+## Pregunta 2 
 Edad promedio de personas en cada rama de actividad.
 
-## pregunta 3
+## Pregunta 3
 Cantidad promedio de ingreso por etnia 
 
-## pregunta 4 
+## Pregunta 4 
 Cantidad máxima de ingreso por etnia 
 
-## pregunta 5
+## Pregunta 5
 Cantidad mínima de ingreso por etnia
 
 `val crosGeneroEtn = data.stat.crosstab("etnia", "genero").orderBy("etnia_genero")`

@@ -40,7 +40,7 @@ Cantidad de personas por etnia por cada año
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/8.png)
 
 ## Pregunta 9
-Visualizacion de edad promedio por grupo de ocupaciones de los ciudadanos.
+Visualización de edad promedio por grupo de ocupaciones de los ciudadanos.
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/9.png)
 

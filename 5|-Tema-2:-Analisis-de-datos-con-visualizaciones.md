@@ -84,27 +84,29 @@ In [6]:
 `data.groupBy("etnia").pivot("genero").min("ingreso_laboral").orderBy("etnia").show`
 
 Visualizacion de edad promedio por rama de actividad de los ciudadanos.
+
 In [7]:
 
 `z.show(data.groupBy("rama_actividad").pivot("genero").agg(round(avg("edad")).cast(IntegerType)).orderBy("rama_actividad"))`
 
 Con este metodo(z.show) vemos de forma mas visual el ingresos promedio por etnia.
+
 In [8]:
 
 `z.show(data.groupBy("etnia").pivot("genero").avg("ingreso_laboral").orderBy("etnia"))`
 
 Cantidad de personas por etnia por cada año
-In [9]:
 
+In [9]:
 `z.show(data.groupBy("etnia").pivot("anio").count.orderBy("etnia"))`
 
 Visualizacion de edad promedio por grupo de ocupaciones de los ciudadanos.
-In [10]:
 
+In [10]:
 `z.show(data.groupBy("grupo_ocupacion").pivot("genero").agg(round(avg("edad")).cast(IntegerType)).orderBy("grupo_ocupacion"))`
 
 Ingresos por meses de cada etnia
-In [1]:
 
+In [11]:
 `z.show(data.groupBy("mes").pivot("etnia").avg("ingreso_laboral").orderBy("mes"))`
 

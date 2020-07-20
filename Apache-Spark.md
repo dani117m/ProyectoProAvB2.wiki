@@ -21,6 +21,7 @@ Además, como hemos ido viendo a lo largo del post, se integra de manera muy có
 
 Qué es Apache Spark (2018, Julio 02).
 Recuperado de https://openwebinars.net/blog/que-es-apache-spark/
+
 Apache Spark: Introducción, qué es y cómo funciona (2018, Enero).
 Recuperado de https://www.esic.edu/rethink/tecnologia/apache-spark-introduccion-que-es-y-como-funciona
 

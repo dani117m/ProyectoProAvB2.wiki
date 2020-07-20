@@ -6,19 +6,29 @@ Encontrar la cantidad total de géneros por cada etnia en la base de datos.
 ## Pregunta 2 
 Edad promedio de personas en cada rama de actividad.
 
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/tema2pregunta2.png)
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/tema2pregunta2.1.png)
+
 ## Pregunta 3
 Cantidad promedio de ingreso por etnia 
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/tem2pregunta3.png)
 
 ## Pregunta 4 
 Cantidad máxima de ingreso por etnia 
 
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/tema2pregunta4.png)
+
 ## Pregunta 5
 Cantidad mínima de ingreso por etnia
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/tema2pregunta5.png)
 
 Código utilizado:
 
 In [1]:
 `val crosGeneroEtn = data.stat.crosstab("etnia", "genero").orderBy("etnia_genero")`
+
 `crosGeneroEtn.show`
 
 In [2]:

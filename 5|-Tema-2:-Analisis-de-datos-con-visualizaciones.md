@@ -32,18 +32,22 @@ Visualización de edad promedio por rama de actividad de los ciudadanos.
 ## Pregunta 7
 Con este metodo(z.show) vemos de forma mas visual el ingresos promedio por etnia.
 
-![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/6.png)
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/7.png)
 
 ## Pregunta 8
 
 
-![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/6.png)
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/8.png)
 
-## Pregunta 8
+## Pregunta 9
 
 
-![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/6.png)
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/9.png)
 
+## Pregunta 10
+
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/10.png)
 
 Código utilizado:
 

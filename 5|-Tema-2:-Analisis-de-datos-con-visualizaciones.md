@@ -18,14 +18,18 @@ Código utilizado:
 In [1]:
 `val crosGeneroEtn = data.stat.crosstab("etnia", "genero").orderBy("etnia_genero")`
 `crosGeneroEtn.show`
+
 In [2]:
 `data.groupBy("rama_actividad").pivot("genero").avg("edad").orderBy("rama_actividad").show`
+
 In [3]:
 `data.groupBy("rama_actividad").pivot("genero").agg(round(avg("edad")).cast(IntegerType)).orderBy("rama_actividad").show`
 
 In [4]:
 `data.groupBy("etnia").pivot("genero").avg("ingreso_laboral").orderBy("etnia").show`
+
 In [5]:
 `data.groupBy("etnia").pivot("genero").max("ingreso_laboral").orderBy("etnia").show`
+
 In [6]:
 `data.groupBy("etnia").pivot("genero").min("ingreso_laboral").orderBy("etnia").show`

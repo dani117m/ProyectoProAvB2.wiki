@@ -86,13 +86,11 @@ In [6]:
 Visualizacion de edad promedio por rama de actividad de los ciudadanos.
 
 In [7]:
-
 `z.show(data.groupBy("rama_actividad").pivot("genero").agg(round(avg("edad")).cast(IntegerType)).orderBy("rama_actividad"))`
 
 Con este metodo(z.show) vemos de forma mas visual el ingresos promedio por etnia.
 
 In [8]:
-
 `z.show(data.groupBy("etnia").pivot("genero").avg("ingreso_laboral").orderBy("etnia"))`
 
 Cantidad de personas por etnia por cada año

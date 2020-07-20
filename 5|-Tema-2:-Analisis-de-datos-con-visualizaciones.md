@@ -39,6 +39,7 @@ In [2]:
 `data.groupBy("rama_actividad").pivot("genero").avg("edad").orderBy("rama_actividad").show`
 
 Este método esta mas refinado y mejora su presentación la usuario.
+
 In [3]:
 `data.groupBy("rama_actividad").pivot("genero").agg(round(avg("edad")).cast(IntegerType)).orderBy("rama_actividad").show`
 

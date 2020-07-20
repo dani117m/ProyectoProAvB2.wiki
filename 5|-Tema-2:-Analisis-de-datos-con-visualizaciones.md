@@ -44,13 +44,16 @@ In [3]:
 `data.groupBy("rama_actividad").pivot("genero").agg(round(avg("edad")).cast(IntegerType)).orderBy("rama_actividad").show`
 
 Cantidad promedio de ingreso por etnia 
+
 In [4]:
 `data.groupBy("etnia").pivot("genero").avg("ingreso_laboral").orderBy("etnia").show`
 
 Cantidad máxima de ingreso por etnia 
+
 In [5]:
 `data.groupBy("etnia").pivot("genero").max("ingreso_laboral").orderBy("etnia").show`
 
 Cantidad mínima de ingreso por etnia 
+
 In [6]:
 `data.groupBy("etnia").pivot("genero").min("ingreso_laboral").orderBy("etnia").show`

@@ -34,15 +34,16 @@ Con este metodo(z.show) vemos de forma mas visual el ingresos promedio por etnia
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/6.png)
 
-## Pregunta 7
-Con este metodo(z.show) vemos de forma mas visual el ingresos promedio por etnia.
+## Pregunta 8
+
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/6.png)
 
-## Pregunta 7
-Con este metodo(z.show) vemos de forma mas visual el ingresos promedio por etnia.
+## Pregunta 8
+
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/6.png)
+
 
 Código utilizado:
 

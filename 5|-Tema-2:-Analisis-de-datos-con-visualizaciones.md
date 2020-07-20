@@ -1,6 +1,8 @@
 ## Pregunta 1 
 Encontrar la cantidad total de géneros por cada etnia en la base de datos.
 
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/tema2pregunta1.png)
+
 ## Pregunta 2 
 Edad promedio de personas en cada rama de actividad.
 

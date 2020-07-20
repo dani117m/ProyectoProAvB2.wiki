@@ -57,11 +57,14 @@ Los Mulato tienen un minimo de 0$ y maximo de 12900$
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/8.png)
 
+El grupo opcupacion que domina en las 4 etnias es Trabajadores no calificados, ocupaciones elementales
 ***
 
 ## Pregunta 9
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/9.png)
+
+La actividad que domina en las 4 etnias es la Agricultura, ganadería caza y silvicultura y pesca
 
 ***
 
@@ -69,12 +72,14 @@ Los Mulato tienen un minimo de 0$ y maximo de 12900$
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/10.png)
 
+El genero que domina en las 4 etnias es el Hombre
 ***
 
 ## Pregunta 11
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/11.png)
 
+Los Indigenas con 4, seguido los Mulatos con 3 , los Afroecuatorianos con 2 y finalmente los Negros con 1 son las personas que ganan mas de 100000
 ***
 
 ### Codigo utilizado:

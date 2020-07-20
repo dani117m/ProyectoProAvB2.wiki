@@ -24,6 +24,26 @@ Cantidad mínima de ingreso por etnia
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/tema2pregunta5.png)
 
+## Pregunta 6
+Visualización de edad promedio por rama de actividad de los ciudadanos.
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/6.png)
+
+## Pregunta 7
+Con este metodo(z.show) vemos de forma mas visual el ingresos promedio por etnia.
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/6.png)
+
+## Pregunta 7
+Con este metodo(z.show) vemos de forma mas visual el ingresos promedio por etnia.
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/6.png)
+
+## Pregunta 7
+Con este metodo(z.show) vemos de forma mas visual el ingresos promedio por etnia.
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/preguntasAnalisisT2/6.png)
+
 Código utilizado:
 
 Encontrar la cantidad total de géneros por cada etnia en la base de datos

@@ -1,8 +1,10 @@
 ## Pregunta 1
+### ¿Cual es la cantidad de personas por Etnia?
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/1.png)
 
-## Pregunta 1
+## Pregunta 2
+### ¿Porsentaje Indigenas, Afroecuatorianos , Negro y Mulato?
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/2.png)
 

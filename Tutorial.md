@@ -198,5 +198,17 @@ Utilizando `pivot` esta sentencia ayuda a ver una tabla dinamica, `round` para r
 
 ### Visualizar 
 
-Mediante z.show podemos visualizar de manera mas facil los datos de nuestro analisis 
+Mediante `z.show` podemos visualizar de manera mas fácil los datos de nuestro análisis.
+
+De esta manera se ve nuestra consulta con `z.show`:
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part34.png) 
+
+podemos modificar la forma en la que se ve la tabla: 
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part35.png)
+
+otro dejemplo decon `z.show` utilizando el ingreso laboral promedio 
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part36.png) 
 

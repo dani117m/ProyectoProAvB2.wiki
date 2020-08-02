@@ -33,6 +33,10 @@ Vemos la versión de java que tenemos:
 
 `java -version`
 
+### Spark
+
+Ya instalado la base de java procedemos a instalar la spark una solución Big Data orientada al procesamiento de datos.
+Se descarga desde sus pagina web [Apache Spark](https://zeppelin.apache.org/download.html)
 
 `Click derecho en la carpeta donde descargaste el Spark y abrir terminal`
 

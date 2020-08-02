@@ -13,6 +13,19 @@ La instalación debe ser en una terminal del mismo sistema
 Empezamos la instalación con:  
 `sudo apt install openjdk-8-jre-headless `
 
+
+
+`Click derecho en la carpeta donde descargaste el Spark y abrir terminal`
+`tar -xvf spark-2.4.6-bin-hadoop2.7.tgz`
+`sudo mv spark-2.4.6-bin-hadoop2.7 /usr/local/ `
+`sudo ln -s /usr/local/spark-2.4.6-bin-hadoop2.7/ /usr/local/spark `
+`cd /usr/local/spark`
+`export SPARK_HOME=/usr/local/spark`
+`$SPARK_HOME/sbin/start-master.sh`
+`$SPARK_HOME/sbin/start-slave.sh spark://ethane:7077`
+`$SPARK_HOME/sbin/stop-slave.sh`
+`$SPARK_HOME/sbin/stop-master.sh`
+
 Exportamos los archivos: 
 
 `export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64/`

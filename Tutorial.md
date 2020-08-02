@@ -40,8 +40,9 @@ Se descarga desde su pagina web oficial [Apache Spark](https://zeppelin.apache.o
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part7.png)
 Una vez extraído el archivo nos ubicamos en la carpeta donde abriremos una terminal en el cual digitamos lo siguiente:
 
-utilizamos tar para manipular los archivos dentro de la carpeta descargada:
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part8.png)
+utilizamos tar para manipular los archivos dentro de la carpeta descargada:
+
 
 `tar -xvf spark-2.4.6-bin-hadoop2.7.tgz`
 

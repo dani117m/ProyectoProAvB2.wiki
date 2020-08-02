@@ -42,6 +42,7 @@ Una vez extraído el archivo nos ubicamos en la carpeta donde abriremos una term
 
 utilizamos tar para manipular los archivos dentro de la carpeta descargada:
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part8.png)
+
 `tar -xvf spark-2.4.6-bin-hadoop2.7.tgz`
 
 Damos permisos de usuario para empezar ademas de elegir el lugar de instalación:

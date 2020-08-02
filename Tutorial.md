@@ -115,7 +115,7 @@ Para comenzar con el análisis de los datos podemos empezar con un la importacio
 
 `import org.apache.spark.sql.types._ `
 
-`val myDataSchema = StructType( 
+`val myDataSchema = StructType( `
 
     Array( 
 

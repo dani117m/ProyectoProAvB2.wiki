@@ -10,7 +10,7 @@ La instalación debe ser en una terminal del mismo sistema
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part1.png)
 
-Empezamos la instalación con:  
+Empezamos la instalación(sudo para dar permiso de usuario) con:  
 `sudo apt install openjdk-8-jre-headless `
 
 Exportamos los archivos: 
@@ -40,19 +40,32 @@ Se descarga desde su pagina web oficial [Apache Spark](https://zeppelin.apache.o
 
 Una vez extraído el archivo nos ubicamos en la carpeta donde abriremos una terminal en el cual digitamos lo siguiente:
 
+utilizamos tar para manipular los archivos dentro de la carpeta descargada:
+
 `tar -xvf spark-2.4.6-bin-hadoop2.7.tgz`
+
+Damos permisos de usuario para empezar ademas de elegir el lugar de instalación:
 
 `sudo mv spark-2.4.6-bin-hadoop2.7 /usr/local/ `
 
 `sudo ln -s /usr/local/spark-2.4.6-bin-hadoop2.7/ /usr/local/spark `
 
+Ubicamos con la ubicación con cd: 
+
 `cd /usr/local/spark`
 
+Exportamos los datos de Spark de la carpeta:
+
 `export SPARK_HOME=/usr/local/spark`
+
+Una vez la finalizada la exportación nos vamos al master de spark,
+en el cual podremos iniciar el mismos con Start-master:
 
 `$SPARK_HOME/sbin/start-master.sh`
 
 `$SPARK_HOME/sbin/start-slave.sh spark://ethane:7077`
+
+También para el procesos de ejecución del mismo:
 
 `$SPARK_HOME/sbin/stop-slave.sh`
 

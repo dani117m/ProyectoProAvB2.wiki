@@ -87,7 +87,7 @@ Los Indigenas con 4, seguido los Mulatos con 3 , los Afroecuatorianos con 2 y fi
 
 ### Código utilizado:
 
-Se importa import `org.apache.spark.sql.types._` y se estructura la base de datos con su diferentes tipos de atributos.
+Se importa `import org.apache.spark.sql.types._` y se estructura la base de datos con su diferentes tipos de atributos.
  
 In [0]:
 
@@ -115,6 +115,8 @@ In [0]:
 
 In [1]:
 
+Importamos la base de datos de nuestro archivo csv de nuestro ordenador y lo subimos a zeppelin.
+
 `val data = spark
   .read
   .schema(myDataSchema)
@@ -126,54 +128,83 @@ In [1]:
 1¿Cual es la cantidad de personas por Etnia?
 In [3]:
 
+Consulta simple de agrupación y conteo de etnias, la cantidad de personas por etnia. 
+
 `data.groupBy("etnia")
 .count()
 .sort("etnia")
 .show()`
+
+Con este método creamos una dataframe por etnia:
+
+Etnia indígena 
 
 In [4]:
 
 `val dataI = data.where($"etnia" === "1 - Indígena")`
 `print("\nIndigenas: " + dataI.count + "\n")`
 
+Etnia Afroecuatoriano 
+
 In [5]:
 
 `val dataA = data.where($"etnia" === "2 - Afroecuatoriano")`
 `print("\nAfroecuatoriano: " + dataA.count + "\n")`
+
+Etnia Negro 
 
 In [6]:
 
 `val dataN = data.where($"etnia" === "3 - Negro")`
 `print("\nNegro: " + dataN.count + "\n")`
 
+Etnia Mulato
+ 
 In [7]:
 
 `val dataM = data.where($"etnia" === "4 - Mulato")`
 `print("\nMulato: " + dataN.count + "\n")`
 
-2¿Porsentaje Indigenas, Afroecuatorianos , Negro y Mulato?
+
+
+¿Porsentaje Indigenas, Afroecuatorianos , Negro y Mulato?
+
+Se utiliza un print donde se puede calcular el porcentaje de los diferentes dataframes.
+
 In [9]:
 
 `print(f"\n${(dataI.count / data.count.toDouble) * 100}%.2f%% Indigenas \n${(dataA.count / data.count.toDouble) * 100}%.2f%% Afroecuatoriano \n${(dataN.count / data.count.toDouble) * 100}%.2f%% Negro \n${(dataM.count / data.count.toDouble) * 100}%.2f%% Mulato \n")`
 
-3. ¿Cual es el valor promedio de ingresos para Indigenas, Afroecuatorianos , Negro y Mulato?
+¿Cual es el valor promedio de ingresos para Indigenas, Afroecuatorianos , Negro y Mulato?
+
+Mostrar el valor promedio con `avg` con relación a los indígenas.
+
 In [11]:
 
 `dataI.select(avg("ingreso_laboral").as("Indigenas")).show`
+
+Mostrar el valor promedio con `avg` con relación a los Afroecuatorianos.
 
 In [12]:
 
 `dataA.select(avg("ingreso_laboral").as("Afroecuatorianos")).show`
 
+Mostrar el valor promedio con `avg` con relación a los Negro.
+
 In [13]:
 
 `dataN.select(avg("ingreso_laboral").as("Negro")).show`
+
+Mostrar el valor promedio con `avg` con relación a los Mulato.
 
 In [14]:
 
 `dataM.select(avg("ingreso_laboral").as("Mulato")).show`
 
-4¿Cual es el porcentaje de Indigenas, Afroecuatorianos , Negro y Mulato que ganan menos del salario minimo unificado?
+¿Cual es el porcentaje de Indigenas, Afroecuatorianos , Negro y Mulato que ganan menos del salario minimo unificado?
+
+Con este método nos aseguramos que el porcentaje sea el correcto 
+
 In [16]:
 
 `var pMenorASBIndigena = (dataI.where($"ingreso_laboral" < 400).count / dataI.count.toDouble) * 100 `
@@ -194,7 +225,8 @@ In [19]:
 `var pMenorASBMulato = (dataM.where($"ingreso_laboral" < 400).count / dataM.count.toDouble) * 100 `
 `print("\nMulato: " + pMenorASBMulato + "\n")`
 
-5¿Cual es el porcentaje de Indigenas, Afroecuatorianos , Negro y Mulato ganan mas del salario minimo unificado?
+¿Cual es el porcentaje de Indigenas, Afroecuatorianos , Negro y Mulato ganan mas del salario minimo unificado?
+
 In [21]:
 
 `var pMayorrASBI = (dataI.where($"ingreso_laboral" > 400).count / dataI.count.toDouble) * 100 `
@@ -215,7 +247,8 @@ In [24]:
 var pMayorASBM = (dataM.where($"ingreso_laboral" > 400).count / dataM.count.toDouble) * 100 
 print("\nMulato: " + pMayorASBM + "\n")
 
-6¿Cual es el porcentaje de Indigenas, Afroecuatorianos , Negro y Mulato que ganan el salario basico unificado?
+¿Cual es el porcentaje de Indígenas, Afroecuatorianos , Negro y Mulato que ganan el salario basico unificado?
+
 In [26]:
 
 `var pIgualASBI = (dataI.where($"ingreso_laboral" === 400).count / dataI.count.toDouble) * 100 `
@@ -236,7 +269,8 @@ In [29]:
 `var pIgualASBM = (dataM.where($"ingreso_laboral" === 400).count / dataM.count.toDouble) * 100 `
 `print("\nMulato: " + pIgualASBM + "\n")`
 
-7. ¿Cuales son los valores maximo y minimo que reciben Indigenas, Afroecuatorianos , Negro y Mulato por sus actividades laborales?
+¿Cuales son los valores maximo y minimo que reciben Indigenas, Afroecuatorianos , Negro y Mulato por sus actividades laborales?
+
 In [31]:
 
 `dataI.select(min("ingreso_laboral").as("Minimo Indigenas"), max("ingreso_laboral").as("Maximo Indigenas")).show`
@@ -253,7 +287,8 @@ In [34]:
 
 `dataM.select(min("ingreso_laboral").as("Minimo Mulato"), max("ingreso_laboral").as("Maximo Mulato")).show`
 
-8. ¿Cuales son los grupos de ocupacion que realizan los Indigenas, Afroecuatorianos , Negro y Mulato?
+¿Cuales son los grupos de ocupacion que realizan los Indigenas, Afroecuatorianos , Negro y Mulato?
+
 In [36]:
 
 `dataI.groupBy("etnia", "grupo_ocupacion").count().sort("grupo_ocupacion").show()`
@@ -270,7 +305,8 @@ In [39]:
 
 `dataM.groupBy("etnia", "grupo_ocupacion").count().sort("grupo_ocupacion").show()`
 
-9¿Cuales son las ramas que ocupa los Indigenas, Afroecuatorianos , Negro y Mulato?
+¿Cuales son las ramas que ocupa los Indigenas, Afroecuatorianos , Negro y Mulato?
+
 In [41]:
 
 `dataI.groupBy("etnia", "rama_actividad").count().sort("rama_actividad").show()`
@@ -288,6 +324,7 @@ In [44]:
 `dataM.groupBy("etnia", "rama_actividad").count().sort("rama_actividad").show()`
 
 ¿Cantidad de mujeres y hombre Indigenas, Afroecuatorianos , Negro y Mulato?
+
 In [46]:
 
 `dataI.groupBy("etnia", "genero").count().sort("genero").show()`

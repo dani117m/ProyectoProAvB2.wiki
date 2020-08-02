@@ -110,3 +110,4 @@ Stop para paralizar el zeppelin:
 `/home/daniel/Documentos/zeppelin/bin/zeppelin-daemon.sh stop`
 
 ## Manipulación de datos, comando y visualizaciones 
+

@@ -36,9 +36,9 @@ Vemos la versión de java que tenemos:
 ### Spark
 
 Ya instalado la base de java procedemos a instalar la spark una solución Big Data orientada al procesamiento de datos.
-Se descarga desde sus pagina web [Apache Spark](https://zeppelin.apache.org/download.html)
+Se descarga desde su pagina web oficial [Apache Spark](https://zeppelin.apache.org/download.html) (se recomienda zeppelin-0.9.0-preview2-bin-all.tgz)
 
-`Click derecho en la carpeta donde descargaste el Spark y abrir terminal`
+Una vez extraído el archivo nos ubicamos en la carpeta donde abriremos una terminal en el cual digitamos lo siguiente:
 
 `tar -xvf spark-2.4.6-bin-hadoop2.7.tgz`
 

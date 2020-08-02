@@ -13,3 +13,5 @@ Apache Zeppelin ofrece diversas ventajas como son:
     Interfaz sobre Bootstrap y AngularJS: Visualmente es muy agradable y tiene una facilidad para poder adecuarlo todavía más a nuestras preferencias, aunque, los usuarios que lo visualizen también podrán hacer los cambios que requieran para adecuarlo todavía más.
 
 Para la instalación revisar en Tutorial [aqui](https://github.com/dani117m/ProyectoProAvB2/wiki/5%7C-Tutorial-y-manipulacion-con-Zeppelin)
+
+Joakim Vivas. (22 de septiembre de 2017). Apache Zeppelin, analítica rápida y simple para nuestras aplicaciones. theninjacto. https://www.theninjacto.xyz/Apache-Zeppelin-analitica-para-nuestras-aplicaciones/

@@ -1,6 +1,6 @@
 Apache Zeppelin es una más que buena solución para poder implimentar visualizaciones de analítica de datos como web notebook. Es decir, podremos generar a partir de su webserver un Dashboard con nuestras analíticas o, también, en formato embedded dentro de nuestras própias aplicaciones.
 
-![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/Zeppelinejemplo.png.jpg)
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/Zeppelinejemplo.png)
 
 Apache Zeppelin ofrece diversas ventajas como son:
 

@@ -13,10 +13,14 @@ para empezar la instalación:
 Exportamos los archivos: 
 `export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64/`
 
+Se imprime el java_home para asegurar que este instalado: 
 `echo $JAVA_HOME `
 
+Exportamos el Path:
 `export PATH=$PATH:$JAVA_HOME/bin` 
 
+Nos aseguramos de que el Path este correcto:
 `echo $PATH `
 
+Vemos la versión de java que tenemos:  
 `java -version`

@@ -119,7 +119,7 @@ Para comenzar con el análisis de los datos podemos empezar con un la importacio
 
 `    Array( `
 
-`        StructField("id_persona", DecimalType(26, 0), true), `
+                                   `        StructField("id_persona", DecimalType(26, 0), true), `
 
 `        StructField("anio", IntegerType, true), `
 

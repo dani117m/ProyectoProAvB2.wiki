@@ -111,7 +111,7 @@ Stop para paralizar el zeppelin:
 
 ## Manipulación de datos, comando y visualizaciones 
 
-Para comenzar con el análisis de los datos podemos empezar con un la importación del paquete `org.apache.spark.sql.types._` una vez echo, para manipular los archivos de nuestra Base de datos de forma mas fácil podemos usar la siguiente linea de código.
+Para comenzar con el análisis de los datos podemos empezar con un la importación del paquete `org.apache.spark.sql.types._` una vez echo, para manipular los archivos de nuestra Base de datos de forma mas fácil podemos usar la siguiente linea de código, en la cual usamos un `StructTyoe`y `StructField` con el cual crearemos un dataframe, también se debe colocar el tipo de variable que es cada atributo ya sean String, decimal, int, double.
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part13.png)
 

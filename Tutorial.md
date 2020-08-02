@@ -111,3 +111,21 @@ Stop para paralizar el zeppelin:
 
 ## Manipulación de datos, comando y visualizaciones 
 
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part13.png)
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part14.png)
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part15.png)
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part16.png)
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part17.png)
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part18.png)
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part19.png)
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part20.png)
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part21.png)
+

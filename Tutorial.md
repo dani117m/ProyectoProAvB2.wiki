@@ -130,7 +130,7 @@ Ejemplo de consulta:
 
 En zeppelin podemos crear dataframe que contenga solo una variable para evaluar, siendo esta una copia de la original pero que solo contiene los datos que deseamos:  
 
-Método para crear un dataframe auxiliar: 
+Método para crear un dataframe auxiliar: `val nombrenuevo = data.where($"nombrecolumna" === "valor de columna")`
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part16.png)
 
@@ -139,6 +139,8 @@ Método para crear un dataframe auxiliar:
 Con los dataframe creados podemos utilizarlos para sacar el procentaje de cada uno, esto se logra con la siguiente consulta.
 
 `print(f"\n${(dataI.count / data.count.toDouble) * 100}%.2f%% Indigenas \n${(dataA.count / data.count.toDouble) * 100}%.2f%% Afroecuatoriano \n${(dataN.count / data.count.toDouble) * 100}%.2f%% Negro \n${(dataM.count / data.count.toDouble) * 100}%.2f%% Mulato \n")`
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part18.png)
 
 
 

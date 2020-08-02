@@ -1,4 +1,3 @@
-# INICIO 
 ## Bienvenido a la Wiki de el proyecto de Programacion avanzada!
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/portada.jpg)
 

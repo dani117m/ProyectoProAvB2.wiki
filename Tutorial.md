@@ -111,6 +111,8 @@ Stop para paralizar el zeppelin:
 
 ## Manipulación de datos, comando y visualizaciones 
 
+Para comenzar con el análisis de los datos podemos empezar con un `StructType`  `StructField` 
+
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part13.png)
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part14.png)

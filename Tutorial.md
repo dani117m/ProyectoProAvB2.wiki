@@ -137,13 +137,5 @@ Con los dataframe creados podemos utilizarlos para sacar el procentaje de cada u
 
 `print(f"\n${(dataI.count / data.count.toDouble) * 100}%.2f%% Indigenas \n${(dataA.count / data.count.toDouble) * 100}%.2f%% Afroecuatoriano \n${(dataN.count / data.count.toDouble) * 100}%.2f%% Negro \n${(dataM.count / data.count.toDouble) * 100}%.2f%% Mulato \n")`
 
-![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part17.png)
 
-![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part18.png)
-
-![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part19.png)
-
-![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part20.png)
-
-![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part21.png)
 

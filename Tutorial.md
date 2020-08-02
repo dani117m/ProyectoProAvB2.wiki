@@ -9,3 +9,9 @@ Para empezar con esta herramienta necesitamos Java:
 La primera parte de la instalación en linux:
 para empezar la instalación:  
 `sudo apt install openjdk-8-jre-headless `
+
+`export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64/`
+`echo $JAVA_HOME `
+`export PATH=$PATH:$JAVA_HOME/bin` 
+`echo $PATH `
+`java -version`

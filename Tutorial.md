@@ -33,7 +33,7 @@ Vemos la versión de java que tenemos:
 
 `java -version`
 
-### Spark
+### Instalar Spark
 
 Ya instalado la base de java procedemos a instalar la spark una solución Big Data orientada al procesamiento de datos.
 Se descarga desde su pagina web oficial [Apache Spark](https://zeppelin.apache.org/download.html) (se recomienda zeppelin-0.9.0-preview2-bin-all.tgz)
@@ -70,3 +70,38 @@ También para el procesos de ejecución del mismo:
 `$SPARK_HOME/sbin/stop-slave.sh`
 
 `$SPARK_HOME/sbin/stop-master.sh`
+
+### Instalar Zeppelin
+
+En la misma carpeta anteriormente utilizada de igual manera abriremos una terminal,
+se manejan los datos con tar nuevamente.
+
+`tar -xvf zeppelin-0.9.0-preview1-bin-all.tgz `
+
+Se le da permisos de super usuario:
+por motivos de didácticos yo uso el usuario de mi computador:
+
+`sudo mv zeppelin-0.9.0-preview1-bin-all /home/usarname/Documentos/`
+
+Este es el comando con mi usuario:
+
+`sudo mv zeppelin-0.9.0-preview1-bin-all /home/daniel/Documentos/`
+
+S usa esto para iniciar zeppelin:
+
+`sudo ln -s /home/daniel/Documentos/zeppelin-0.9.0-preview1-bin-all /home/ricardoifc/Documentos/zeppelin`
+
+Ahora para levantar la herramienta utilizamos los siguientes comando en cualquier terminal:
+Start para levantar zeppelin: 
+
+`/home/daniel/Documentos/zeppelin/bin/zeppelin-daemon.sh start`
+
+Reload para recargar la pagina por si ocurre algún error: 
+
+`/home/daniel/Documentos/zeppelin/bin/zeppelin-daemon.sh reload`
+
+Stop para paralizar el zeppelin:
+
+`/home/daniel/Documentos/zeppelin/bin/zeppelin-daemon.sh stop`
+
+

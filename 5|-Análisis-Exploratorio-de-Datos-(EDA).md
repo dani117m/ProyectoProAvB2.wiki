@@ -5,5 +5,8 @@ Medición y descripción de los datos tecnológicos —tipológicos— y dimensi
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/eda1.png)
 
 Los cálculos estadísticos orientan sobre la fiabilidad de las muestras usadas, aunque no son infalibles, e indican si los resultados obtenidos al calcular las pruebas inferenciales son aceptables, es lo que llamamos nivel de confianza (se debe procurar que éste nunca sea inferior al 95% = 0,95). 
+
+Bibliografia: 
+
 García Barbancho, Alfonso (1973). Estadística elemental moderna. Editorial Ariel SA, Málaga. ISBN 84-334-0121-5.
 García Pérez, Alfonso (1992). Estadística aplicada: Conceptos básicos. Universidad Nacional de Educación a Distancia, Madrid. https://es.wikipedia.org/wiki/An%C3%A1lisis_exploratorio_de_datos

@@ -124,6 +124,7 @@ Importación de datos:
 Una vez importado la base de zeppelin podemos empezar con las consultas y el análisis de los datos, como primera consulta usamos un `data.groupBy.count().sort().show(), obteniendo la cantidad total de personas por etnia`.  
 
 Ejemplo de consulta:
+
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part15.png)
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part16.png)

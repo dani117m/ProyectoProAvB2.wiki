@@ -115,9 +115,11 @@ Para comenzar con el análisis de los datos podemos empezar con un la importaci�
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part13.png)
 
-Ahora procedemos a ingresar los datos de nuestro archivo CSV desde nuestro ordenador hasta el Zeppelin, el código `option("delimiter", "\t")` se utiliza para identificar el tipo de separador que tiene nuestra base de datos, este puede ser tanto saltos de linea como ;, :, entre otros, como ejemplo de un delimitador diferente `option("delimiter", ";")`. 
+Ahora procedemos a ingresar los datos de nuestro archivo CSV desde nuestro ordenador hasta el Zeppelin, el código `option("delimiter", "\t")` se utiliza para identificar el tipo de separador que tiene nuestra base de datos, este puede ser tanto saltos de linea como (;), (:), entre otros, como ejemplo de un delimitador diferente `option("delimiter", ";")`. 
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part14.png)
+
+Una vez importado la base de zeppelin podemos empezar con las consultas y el análisis de los datos, como primera consulta usamos un `data.groupBy.count().sort().show()`  
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part15.png)
 

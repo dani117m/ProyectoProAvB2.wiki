@@ -136,7 +136,7 @@ Método para crear un dataframe auxiliar: `val nombrenuevo = data.where($"nombre
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part17.png)
 
-Con los dataframe creados podemos utilizarlos para sacar el procentaje de cada uno, esto se logra con la siguiente consulta.
+Con los dataframe creados podemos utilizarlos para sacar el porcentaje de cada uno, esto se logra con la siguiente consulta.
 
 `print(f"\n${(dataI.count / data.count.toDouble) * 100}%.2f%% Indigenas \n${(dataA.count / data.count.toDouble) * 100}%.2f%% Afroecuatoriano \n${(dataN.count / data.count.toDouble) * 100}%.2f%% Negro \n${(dataM.count / data.count.toDouble) * 100}%.2f%% Mulato \n")`
 
@@ -152,7 +152,7 @@ Ejemplo 2
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part20.png)
 
-Tambien podemos ver quien ganan menos del salario minimo unificado de esta forma:
+También podemos ver quien ganan menos del salario mínimo unificado de esta forma:
 
 Ejemplo 1
 
@@ -162,7 +162,7 @@ Ejemplo 2
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part22.png)
 
-De la misma manera podemos obtener quien gana mas del salario minimo unificado: 
+De la misma manera podemos obtener quien gana mas del salario mínimo unificado: 
 
 Ejemplo 1
 
@@ -172,11 +172,11 @@ Ejemplo 2
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part24.png)
 
-Utilizando `min` para obtener el minimo ingreso salarial y `max` para obtener el maximo ingreso salarial: 
+Utilizando `min` para obtener el mínimo ingreso salarial y `max` para obtener el máximo ingreso salarial: 
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part28.png)
 
-Los grupos de ocupacion tambien puede ser viualizados con este tipode codigos
+Los grupos de ocupación también puede ser visualizados con este tipo de códigos
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part29.png)
 
@@ -192,7 +192,7 @@ Con `crosstab` podemos crear una tabla doble y ordenado.
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part32.png)
 
-Utilizando `pivot` esta sentencia ayuda a ver una tabla dinamica, `round` para redondear un atributo double, `cast` para convertir un atributo double a int.
+Utilizando `pivot` esta sentencia ayuda a ver una tabla dinámica, `round` para redondear un atributo double, `cast` para convertir un atributo double a int.
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part33.png)
 
@@ -208,7 +208,7 @@ podemos modificar la forma en la que se ve la tabla:
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part35.png)
 
-otro dejemplo decon `z.show` utilizando el ingreso laboral promedio 
+otro ejemplo con `z.show` utilizando el ingreso laboral promedio 
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part36.png) 
 

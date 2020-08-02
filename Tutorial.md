@@ -95,14 +95,17 @@ S usa esto para iniciar zeppelin:
 
 Ahora para levantar la herramienta utilizamos los siguientes comando en cualquier terminal:
 Start para levantar zeppelin: 
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part10.png)
 
 `/home/daniel/Documentos/zeppelin/bin/zeppelin-daemon.sh start`
 
 Reload para recargar la pagina por si ocurre algún error: 
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part11.png)
 
 `/home/daniel/Documentos/zeppelin/bin/zeppelin-daemon.sh reload`
 
 Stop para paralizar el zeppelin:
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part12.png)
 
 `/home/daniel/Documentos/zeppelin/bin/zeppelin-daemon.sh stop`
 

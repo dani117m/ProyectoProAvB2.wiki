@@ -9,4 +9,5 @@ Los cálculos estadísticos orientan sobre la fiabilidad de las muestras usadas,
 Bibliografia: 
 
 García Barbancho, Alfonso (1973). Estadística elemental moderna. Editorial Ariel SA, Málaga. ISBN 84-334-0121-5.
+
 García Pérez, Alfonso (1992). Estadística aplicada: Conceptos básicos. Universidad Nacional de Educación a Distancia, Madrid. https://es.wikipedia.org/wiki/An%C3%A1lisis_exploratorio_de_datos

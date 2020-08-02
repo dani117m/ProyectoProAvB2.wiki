@@ -194,6 +194,6 @@ Con `crosstab` podemos crear una tabla doble y ordenado.
 
 Utilizando `pivot` esta sentencia ayuda a ver una tabla dinamica, `round` para redondear un atributo double, `cast` para convertir un atributo double a int.
 
-https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part33.png
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part33.png)
 
 

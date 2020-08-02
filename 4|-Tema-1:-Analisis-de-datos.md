@@ -85,8 +85,10 @@ El genero que domina en las 4 etnias es el Hombre
 Los Indigenas con 4, seguido los Mulatos con 3 , los Afroecuatorianos con 2 y finalmente los Negros con 1 son las personas que ganan mas de 100000
 ***
 
-### Codigo utilizado:
+### Código utilizado:
 
+Se importa import `org.apache.spark.sql.types._` y se estructura la base de datos con su diferentes tipos de atributos.
+ 
 In [0]:
 
  `import org.apache.spark.sql.types._

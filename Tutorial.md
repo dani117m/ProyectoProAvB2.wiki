@@ -142,5 +142,58 @@ Con los dataframe creados podemos utilizarlos para sacar el procentaje de cada u
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part18.png)
 
+También se utiliza `avg` para obtener el promedio, por ejemplo de un ingreso salarial o una edad:
+
+Ejemplo 1 
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part19.png)
+
+Ejemplo 2
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part20.png)
+
+Tambien podemos ver quien ganan menos del salario minimo unificado de esta forma:
+
+Ejemplo 1
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part21.png)
+
+Ejemplo 2
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part22.png)
+
+De la misma manera podemos obtener quien gana mas del salario minimo unificado: 
+
+Ejemplo 1
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part23.png)
+
+Ejemplo 2
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part24.png)
+
+Utilizando `min` para obtener el minimo ingreso salarial y `max` para obtener el maximo ingreso salarial: 
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part28.png)
+
+Los grupos de ocupacion tambien puede ser viualizados con este tipode codigos
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part29.png)
+
+y Rama de actividades:
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part30.png) 
+
+Podemos agrupar y diferenciar entre dos tipos, en este ejemplo separamos entre hombre y mujer de la etnia Indigena.
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part31.png)
+
+Con `crosstab` podemos crear una tabla doble y ordenado.
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part32.png)
+
+Utilizando `pivot` esta sentencia ayuda a ver una tabla dinamica, `round` para redondear un atributo double, `cast` para convertir un atributo double a int.
+
+https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part33.png
 
 

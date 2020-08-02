@@ -111,13 +111,13 @@ Stop para paralizar el zeppelin:
 
 ## Manipulación de datos, comando y visualizaciones 
 
-Para comenzar con el análisis de los datos podemos empezar con un la importacion del paquete `org.apache.spark.sql.types._` una vez echo, para manipular los archivos de nuestra Base de datos de forma mas facil podemos usar la sigueinte linea de código 
+Para comenzar con el análisis de los datos podemos empezar con un la importación del paquete `org.apache.spark.sql.types._` una vez echo, para manipular los archivos de nuestra Base de datos de forma mas fácil podemos usar la siguiente linea de código.
 
 `import org.apache.spark.sql.types._ `
 
 `val myDataSchema = StructType( `
 
-    Array( 
+`    Array( 
 
         StructField("id_persona", DecimalType(26, 0), true), 
 

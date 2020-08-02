@@ -113,9 +113,9 @@ Stop para paralizar el zeppelin:
 
 Para comenzar con el análisis de los datos podemos empezar con un la importacion del paquete `org.apache.spark.sql.types._` una vez echo, para manipular los archivos de nuestra Base de datos de forma mas facil podemos usar la sigueinte linea de código 
 
-`import org.apache.spark.sql.types._ 
+`import org.apache.spark.sql.types._ `
 
-val myDataSchema = StructType( 
+`val myDataSchema = StructType( 
 
     Array( 
 

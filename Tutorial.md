@@ -113,14 +113,17 @@ Stop para paralizar el zeppelin:
 
 Para comenzar con el análisis de los datos podemos empezar con un la importación del paquete `org.apache.spark.sql.types._` una vez echo, para manipular los archivos de nuestra Base de datos de forma mas fácil podemos usar la siguiente linea de código, en la cual usamos un `StructType`y `StructField` con el cual crearemos un dataframe, también se debe colocar el tipo de variable que es cada atributo ya sean String, decimal, int, double, etc... 
 
+Estructuramos el dataframe:
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part13.png)
 
 Ahora procedemos a ingresar los datos de nuestro archivo CSV desde nuestro ordenador hasta el Zeppelin, el código `option("delimiter", "\t")` se utiliza para identificar el tipo de separador que tiene nuestra base de datos, este puede ser tanto saltos de linea como (;), (:), entre otros, como ejemplo de un delimitador diferente `option("delimiter", ";")`. 
 
+Importación de datos:
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part14.png)
 
-Una vez importado la base de zeppelin podemos empezar con las consultas y el análisis de los datos, como primera consulta usamos un `data.groupBy.count().sort().show()`  
+Una vez importado la base de zeppelin podemos empezar con las consultas y el análisis de los datos, como primera consulta usamos un `data.groupBy.count().sort().show(), obteniendo la cantidad total de personas por etnia`.  
 
+Ejemplo de consulta:
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part15.png)
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part16.png)

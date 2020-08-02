@@ -113,48 +113,6 @@ Stop para paralizar el zeppelin:
 
 Para comenzar con el análisis de los datos podemos empezar con un la importación del paquete `org.apache.spark.sql.types._` una vez echo, para manipular los archivos de nuestra Base de datos de forma mas fácil podemos usar la siguiente linea de código.
 
-(import org.apache.spark.sql.types._ 
-
-val myDataSchema = StructType( 
-
-    Array( 
-
-        StructField("id_persona", DecimalType(26, 0), true), 
-
-        StructField("anio", IntegerType, true), 
-
-        StructField("mes", IntegerType, true), 
-
-        StructField("provincia", IntegerType, true), 
- 
-        StructField("canton", IntegerType, true), 
-
-        StructField("area", StringType, true),  
-
-        StructField("genero", StringType, true), 
-
-        StructField("edad", IntegerType, true), 
-
-        StructField("estado_civil", StringType, true), 
-
-        StructField("nivel_de_instruccion", StringType, true), 
-
-        StructField("etnia", StringType, true), 
-
-        StructField("ingreso_laboral", IntegerType, true), 
-
-        StructField("condicion_actividad", StringType, true), 
-
-        StructField("sectorizacion", StringType, true), 
-
-        StructField("grupo_ocupacion", StringType, true), 
-
-        StructField("rama_actividad", StringType, true), 
-
-        StructField("factor_expansion", DoubleType, true) 
-
-    )); 
-)
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part13.png)
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part14.png)

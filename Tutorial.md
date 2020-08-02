@@ -132,7 +132,7 @@ En zeppelin podemos crear dataframe que contenga solo una variable para evaluar,
 
 Método para crear un dataframe auxiliar: 
 
-![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part16.png)
+
 
 Con los dataframe creados podemos utilizarlos para sacar el procentaje de cada uno, esto se logra con la siguiente consulta.
 

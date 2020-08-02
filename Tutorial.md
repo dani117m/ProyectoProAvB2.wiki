@@ -117,7 +117,7 @@ Para comenzar con el an√°lisis de los datos podemos empezar con un la importaci√
 
 `val myDataSchema = StructType( `
 
-`    Array( 
+    Array( 
 
         StructField("id_persona", DecimalType(26, 0), true), 
 
@@ -153,7 +153,7 @@ Para comenzar con el an√°lisis de los datos podemos empezar con un la importaci√
 
         StructField("factor_expansion", DoubleType, true) 
 
-    ));`   
+    )); 
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/part13.png)
 

@@ -6,8 +6,11 @@ Para empezar con esta herramienta necesitamos Java:
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part0.jpg)
 
-La primera parte de la instalación en linux:
-para empezar la instalación:  
+La instalación debe ser en una terminal del mismo sistema
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part1.png)
+
+Empezamos la instalación con:  
 `sudo apt install openjdk-8-jre-headless `
 
 Exportamos los archivos: 

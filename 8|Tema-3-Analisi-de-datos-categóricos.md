@@ -22,9 +22,7 @@ group by etnia; `
 También podemos consultar la cantidad de por ejemplo indígenas en una localidad en especifico. 
 
 `select p.provincia , p.etnia, v.nombreProvincia , count(v.nombreProvincia) AS total
-
 from practicum.persona p, practicum.provincia v
-
 where etnia = "Indigena"  AND v.nombreProvincia =  "EL ORO";`
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part39.png)
@@ -32,9 +30,7 @@ where etnia = "Indigena"  AND v.nombreProvincia =  "EL ORO";`
 En mysql también se puede utilizar un cast para convertir un valor por ejemplo string a un entero.
 
 `select etnia, CAST(avg(edad) AS UNSIGNED) AS "Edad promedio"
-
 from practicum.persona
-
 group by etnia; `
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part40.png)
@@ -42,9 +38,7 @@ group by etnia; `
 Los pasteles también puede ser usado un count para ver la cantidad de mujeres y hombre de la base de datos.
 
 `SELECT genero, count(*) as "Total"
-
 FROM practicum.persona
-
 GROUP BY genero;`
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part41.png)
@@ -52,10 +46,8 @@ GROUP BY genero;`
 Otro ejemplo de pasteles con mas atributos:
 
 `select grupo_ocupacion, avg((ingreso_laboral))AS salario_Promedio
-
 from practicum.persona
-
-group by grupo_ocupacion
+group by grupo_ocupacion`
 
 Se puede utilizar el `where` para encontrar un dato en especifico:
 

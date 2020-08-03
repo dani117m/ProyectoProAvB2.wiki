@@ -12,7 +12,7 @@ Los mestizos son los que mas hay, como segundo los indígenas y le sigue los mon
 
 
 ## Pregunta 2
-### ¿Porsentaje Indigenas, Afroecuatorianos , Negro y Mulato?
+### ¿Porcentaje Indígenas, Afroecuatorianos , Negro y Mulato?
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/PreguntasAnalisis/2.png)
 

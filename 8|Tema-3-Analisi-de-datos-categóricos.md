@@ -49,10 +49,19 @@ GROUP BY genero;`
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part41.png)
 
+Otro ejemplo de pasteles con mas atributos:
+
 `select grupo_ocupacion, avg((ingreso_laboral))AS salario_Promedio
 
 from practicum.persona
 
 group by grupo_ocupacion
 
-order by grupo_ocupacion desc;`
+Se puede utilizar el `where` para encontrar un dato en especifico:
+
+`select etnia, nivel_de_instruccion, count(nivel_de_instruccion) AS "Nivel educativo"
+from practicum.persona
+where etnia = "Indigena"
+group by nivel_de_instruccion
+order by nivel_de_instruccion desc;` 
+

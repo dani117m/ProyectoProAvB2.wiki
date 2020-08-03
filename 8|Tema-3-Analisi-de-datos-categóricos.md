@@ -26,3 +26,8 @@ from practicum.persona p, practicum.provincia v
 where etnia = "Indigena"  AND v.nombreProvincia =  "EL ORO";`
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part39.png)
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part40.png)
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part41.png)
+

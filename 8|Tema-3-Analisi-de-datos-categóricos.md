@@ -7,3 +7,6 @@ En esta parte utilizamos sentencia mysql que se diferencia de spark por que con 
 `select *
 from practicum.persona;`  
 
+La misma muestra todo los datos que tenemos en nuestra base de datos.
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part37.png)

@@ -1,3 +1,4 @@
+### La primera parte tenemos los resultados (preguntas) y para la segunda parte, como se genero el resultado(codigos)
 ## Pregunta 1 
 Encontrar la cantidad total de géneros por cada etnia en la base de datos.
 

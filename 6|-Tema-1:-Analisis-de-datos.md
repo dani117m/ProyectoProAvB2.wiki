@@ -8,6 +8,12 @@
 
 Los mestizos son los que mas hay, como segundo los indígenas y le sigue los montubios.
 ***
+Consulta simple de agrupación y conteo de etnias, la cantidad de personas por etnia. 
+
+`data.groupBy("etnia")
+.count()
+.sort("etnia")
+.show()`
 
 
 ## Pregunta 2

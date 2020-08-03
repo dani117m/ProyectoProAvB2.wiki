@@ -1,4 +1,5 @@
 ## Análisis de datos relacionado con etnias, ingresos, grupo de ocupaciones, ramas de actividades, genero
+### La primera parte tenemos los resultados (preguntas) y para la segunda parte, como se genero el resultado(codigos)
 
 
 ## Pregunta 1
@@ -8,12 +9,6 @@
 
 Los mestizos son los que mas hay, como segundo los indígenas y le sigue los montubios.
 ***
-Consulta simple de agrupación y conteo de etnias, la cantidad de personas por etnia. 
-
-`data.groupBy("etnia")
-.count()
-.sort("etnia")
-.show()`
 
 
 ## Pregunta 2

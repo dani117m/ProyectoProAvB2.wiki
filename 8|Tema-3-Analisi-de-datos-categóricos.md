@@ -37,5 +37,9 @@ group by etnia; `
 
 Los pasteles también puede ser usado un count para ver la cantidad de mujeres y hombre de la base de datos.
 
+`SELECT genero, count(*) as "Total"
+FROM practicum.persona
+GROUP BY genero;`
+
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part41.png)
 

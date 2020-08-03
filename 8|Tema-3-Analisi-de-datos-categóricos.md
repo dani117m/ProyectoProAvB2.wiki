@@ -10,3 +10,19 @@ from practicum.persona;`
 La misma muestra todo los datos que tenemos en nuestra base de datos.
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part37.png)
+
+Usando la siguiente consulta podemos ver gráficamente los tipos de etnia en un pastel:
+
+`select etnia, count(etnia) AS "Total de personas"
+from practicum.persona
+group by etnia; `
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part38.png)
+
+También podemos consultar la cantidad de por ejemplo indígenas en una localidad en especifico. 
+
+`select p.provincia , p.etnia, v.nombreProvincia , count(v.nombreProvincia) AS total
+from practicum.persona p, practicum.provincia v
+where etnia = "Indigena"  AND v.nombreProvincia =  "EL ORO";`
+
+![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part39.png)

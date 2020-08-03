@@ -27,7 +27,15 @@ where etnia = "Indigena"  AND v.nombreProvincia =  "EL ORO";`
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part39.png)
 
+En mysql también se puede utilizar un cast para convertir un valor por ejemplo string a un entero.
+
+`select etnia, CAST(avg(edad) AS UNSIGNED) AS "Edad promedio"
+from practicum.persona
+group by etnia; `
+
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part40.png)
+
+Los pasteles también puede ser usado un count para ver la cantidad de mujeres y hombre de la base de datos.
 
 ![](https://github.com/dani117m/ProyectoProAvB2/blob/master/imagenes/tutorial1/part41.png)
 

@@ -1,4 +1,4 @@
-## SCRIP utilizado
+## scrip utilizado
 /*
 Tabla temporal, con esta tabla sirve para hacer la importacion de datos en myphpadmin con el csv generado
 

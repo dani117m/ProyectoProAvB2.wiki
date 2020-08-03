@@ -2,7 +2,7 @@
 /*
 Tabla temporal, con esta tabla sirve para hacer la importacion de datos en myphpadmin con el csv generado
 
-DROP TABLE temporal;
+`DROP TABLE temporal;
  
 CREATE TABLE temporal (
   id_Persona VARCHAR(26) NOT NULL UNIQUE,
@@ -310,7 +310,9 @@ INSERT INTO canton (canton, nombreCanton) VALUES ('2402','LA LIBERTAD');
 INSERT INTO canton (canton, nombreCanton) VALUES ('2403','SALINAS');
 
 /*
+`
 Insercion desde la tabla temporal a la tabla persona
+`
 */
 
 INSERT INTO persona
@@ -333,20 +335,12 @@ case when grupo_ocupacion = '' then '' else SUBSTRING_INDEX(grupo_ocupacion , ' 
 case when rama_actividad = '' then '' else SUBSTRING_INDEX(rama_actividad , ' - ', -1)end AS rama_actividad,
 CAST(REPLACE(factor_expansion,',','.' ) AS DECIMAL(16,11))  AS factor_expansion
 FROM temporal;
-
-
+`
+`
 SELECT *
 from persona;
-/*
-Creacion de Usuario invitado y permisos hacer:
-cosultas(SELECT) , disparador (TRIGGERS), referencias (REFERENCES) Y executor(EXECUTE) (EVENT
- */
-create user 'invitado' identified by '123456';
-grant event, execute, reference, trigger, select on bduoc.* to "invitado" with grant option;
+`
 
-
-
-/*
 Instrucciones
 Para obtener el conjunto de datos, en Exel se limpio las primeras filas y se exporto en csv con separador ',' y en UTF8
 Instalación de XAMPP y MYSQL WORKBENCH configuración para phpmyadmin y mysql para la importación de los datos
